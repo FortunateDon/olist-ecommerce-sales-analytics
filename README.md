@@ -83,7 +83,7 @@ The scripts are in the [`SQL`](SQL/) folder.
 
 ### 3. Power BI dashboards
 
-Power BI was used to model the prepared data, create analytical measures and communicate the results through three dashboard pages.
+Power BI was used to model the prepared data, create analytical measures and communicate the results through five dashboard pages.
 
 ## Power BI dashboards
 
@@ -116,7 +116,7 @@ The following findings are based on the SQL results and analysis completed for t
 - **Order growth:** Order volume increased from **22,693 to 53,774** over the same comparable periods, approximately **137.0%** growth.
 - **Highest monthly order value:** November 2017 recorded approximately **R$1.18 million** in total order value across 7,451 orders in the monthly analysis.
 - **Customer identifiers:** The analysis identified **96,096 distinct customer identifiers** across 99,441 customer records.
-- **Late delivery:** Orders classified as late were delivered an average of approximately **8.87 days after their estimated delivery dates**.
+- **Late delivery:** Orders classified as late were delivered an average of approximately **10.62 days after their estimated delivery dates**.
 
 These findings describe the periods and definitions used in this analysis. They should not be interpreted as forecasts or proof of the causes behind the observed trends.
 
@@ -143,11 +143,13 @@ olist-ecommerce-sales-analytics/
 │   ├── 02_Data_Quality_Checks.sql
 │   └── 03_Business_Analysis.sql
 ├── PowerBI/
-│   └── Olist_Ecommerce_Analytics.pbix
+│   └── Olist_Ecommerce_Sales_Analytics.pbix
 ├── Images/
 │   ├── executive-sales-overview.png
 │   ├── product-performance.png
-│   └── seller-customer-insights.png
+│   ├──customer-insights.png 
+│   ├──delivery-logistics.png
+│   └──seller-performance.png
 ├── Data/
 │   └── Dataset information and source notes
 └── README.md
@@ -157,7 +159,7 @@ olist-ecommerce-sales-analytics/
 
 - **[Read the full project report](Documentation/Olist_Ecommerce_Analytics_Report.pdf)**
 - **[View the SQL scripts](SQL/)**
-- **[View the Power BI dashboard file](PowerBI/Olist_Ecommerce_Analytics.pbix)**
+- **[View the Power BI dashboard file](PowerBI/Olist_Ecommerce_Sales_Analytics.pbix)**
 - **[Browse dashboard screenshots](Images/)**
 
 The Power BI report is stored using Git Large File Storage (Git LFS). Download the actual `.pbix` file through GitHub's file page and open it with Power BI Desktop. A Git LFS pointer file is not the dashboard itself.
